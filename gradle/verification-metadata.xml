@@ -10,8 +10,8 @@
       </trusted-artifacts>
    </configuration>
    <components>
-      <component group="dev.codeblvd" name="intake-grader-cpp" version="0.1.0">
-         <artifact name="intake-grader-cpp-0.1.0-linuxx86-64.zip"><sha256 value="9486fe46bd76fc1f17c2377f830831edc9a36069d39983953b5cee92e6a71a5a"/></artifact>
+      <component group="dev.codeblvd" name="intake-grader-cpp" version="0.1.1">
+         <artifact name="intake-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="e56dde7e9180bdbfd586588e24aa8062f81986d5f8a8bee5c0a5829633184c37"/></artifact>
       </component>
    </components>
 </verification-metadata>
