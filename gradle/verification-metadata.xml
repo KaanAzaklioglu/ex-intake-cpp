@@ -12,6 +12,7 @@
    <components>
       <component group="dev.codeblvd" name="intake-grader-cpp" version="0.1.1">
          <artifact name="intake-grader-cpp-0.1.1-linuxx86-64.zip"><sha256 value="e56dde7e9180bdbfd586588e24aa8062f81986d5f8a8bee5c0a5829633184c37"/></artifact>
+         <artifact name="intake-grader-cpp-0.1.1-linuxarm64.zip"><sha256 value="dec031c421920034bda5cda42772fbd55b56e87659c04e36059cbd5e4b8a8b21"/></artifact>
       </component>
    </components>
 </verification-metadata>
