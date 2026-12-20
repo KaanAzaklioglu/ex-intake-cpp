@@ -8,6 +8,16 @@ Make a simulated roller intake pull a game piece in, stop the moment a beam brea
 
 This exercise is about sequencing and sensors. The piece is a scripted object that the roller pulls in and pushes out by its surface speed. It is not contact physics: there is no squish, no slip and no wedging, only a piece, a roller and a beam break. A real intake is messier (see the last section).
 
+## The real game
+
+The replay CAD is a two-roller intake from FRC 2024 CRESCENDO. The piece is a Note: an orange foam ring, 14 in across and 2 in thick. It waits on the pickup tray, and the two rollers pull it in between them. The rollers turn in opposite directions, like the two gears on the far side. The red line across the path is the beam break.
+
+| Named state | What you see on the CAD |
+| ----------- | ----------------------- |
+| Note at the mouth | the ring sits on the tray |
+| Beam blocked | the front edge of the ring cuts the red line, 0.30 m in |
+| Note stowed | the ring is inside the frame, between the deck and the cover |
+
 ## What is in this project
 
 | Path | What it is |
